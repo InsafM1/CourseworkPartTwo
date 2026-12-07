@@ -11,6 +11,7 @@ import com.aggregator.core.storage.StorageException;
 import com.aggregator.core.storage.WriteMode;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
 
 import java.util.List;
@@ -38,7 +39,7 @@ public class PollingScheduler {
                             StorageProperties storageProperties,
                             PollingConfig pollingConfig,
                             List<ApiSource> sources,
-                            Map<String, Storage> storages) {
+                            @Qualifier("storagesByFormat") Map<String, Storage> storages) {
         this.executorService = executorService;
         this.sourcesProperties = sourcesProperties;
         this.storageProperties = storageProperties;
@@ -52,10 +53,6 @@ public class PollingScheduler {
                       String format) {
         if (isRunning.get()) {
             throw new IllegalStateException("polling is already running");
-        }
-
-        if (sourcesNames.isEmpty()) {
-            throw new IllegalArgumentException("no survey source provided");
         }
 
         Storage storage = format == null ? storages.get(storageProperties.defaultStorage().get("format")) : storages.get(format);
@@ -80,6 +77,16 @@ public class PollingScheduler {
                     source.getName(),
                     sourcesProperties.sourcesDefaultParams().get(source.getName())
             );
+
+            if (paramSets == null) {
+                Map<String, List<Map<String, String>>> defaultSources = sourcesProperties.sourcesDefaultParams();
+                paramSets = defaultSources.get(source.getName());
+            }
+
+            if (paramSets == null || paramSets.isEmpty()) {
+                log.warn("No params found for source {}. Using default empty map.", source.getName());
+                paramSets = List.of(Map.of());
+            }
 
             for (Map<String, String> params : paramSets) {
                 ScheduledFuture<?> task = executorService.scheduleWithFixedDelay(

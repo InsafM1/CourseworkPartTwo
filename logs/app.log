@@ -11,3 +11,451 @@
 2026-12-07 19:55:50.970 INFO  com.aggregator.CourseworkPartTwoApplication - Started CourseworkPartTwoApplication in 2.829 seconds (process running for 3.541)
 2026-12-07 19:55:57.892 INFO  org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
 2026-12-07 19:55:57.897 INFO  org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-07 20:04:46.779 INFO  com.aggregator.CourseworkPartTwoApplication - Starting CourseworkPartTwoApplication using Java 21.0.12.1 with PID 15791 (/home/insaf/OpenideProjects/CourseworkPartTwo/target/classes started by insaf in /home/insaf/OpenideProjects/CourseworkPartTwo)
+2026-12-07 20:04:46.783 INFO  com.aggregator.CourseworkPartTwoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 20:04:47.011 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.6.Final
+2026-12-07 20:04:47.960 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-07 20:04:47.977 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:04:47.979 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 20:04:47.980 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-07 20:04:48.028 INFO  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1162 ms
+2026-12-07 20:04:48.770 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:04:48.785 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-07 20:04:48.791 INFO  com.aggregator.CourseworkPartTwoApplication - Started CourseworkPartTwoApplication in 2.504 seconds (process running for 3.228)
+2026-12-07 20:05:47.653 INFO  org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 20:05:47.659 INFO  org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-07 20:09:34.052 INFO  com.aggregator.CourseworkPartTwoApplication - Starting CourseworkPartTwoApplication using Java 21.0.12.1 with PID 16167 (/home/insaf/OpenideProjects/CourseworkPartTwo/target/classes started by insaf in /home/insaf/OpenideProjects/CourseworkPartTwo)
+2026-12-07 20:09:34.056 INFO  com.aggregator.CourseworkPartTwoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 20:09:34.267 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.6.Final
+2026-12-07 20:09:35.244 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-07 20:09:35.256 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:09:35.258 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 20:09:35.258 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-07 20:09:35.299 INFO  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1165 ms
+2026-12-07 20:09:36.307 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:09:36.323 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-07 20:09:36.331 INFO  com.aggregator.CourseworkPartTwoApplication - Started CourseworkPartTwoApplication in 2.803 seconds (process running for 3.649)
+2026-12-07 20:09:51.487 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07 20:09:51.487 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-07 20:09:51.489 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-12-07 20:10:12.906 WARN  com.aggregator.controller.exception.ExceptionController - Bad request: no survey source provided
+2026-12-07 20:10:47.883 INFO  org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 20:10:47.887 INFO  org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-07 20:12:32.421 INFO  com.aggregator.CourseworkPartTwoApplication - Starting CourseworkPartTwoApplication using Java 21.0.12.1 with PID 16430 (/home/insaf/OpenideProjects/CourseworkPartTwo/target/classes started by insaf in /home/insaf/OpenideProjects/CourseworkPartTwo)
+2026-12-07 20:12:32.425 INFO  com.aggregator.CourseworkPartTwoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 20:12:32.653 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.6.Final
+2026-12-07 20:12:33.778 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-07 20:12:33.797 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:12:33.800 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 20:12:33.801 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-07 20:12:33.872 INFO  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1361 ms
+2026-12-07 20:12:34.599 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:12:34.608 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-07 20:12:34.613 INFO  com.aggregator.CourseworkPartTwoApplication - Started CourseworkPartTwoApplication in 2.714 seconds (process running for 3.651)
+2026-12-07 20:12:41.365 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07 20:12:41.366 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-07 20:12:41.369 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-12-07 20:12:41.562 WARN  com.aggregator.controller.exception.ExceptionController - Bad request: Unknown format: csv
+2026-12-07 20:15:07.062 INFO  org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 20:15:07.066 INFO  org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-07 20:15:34.748 INFO  com.aggregator.CourseworkPartTwoApplication - Starting CourseworkPartTwoApplication using Java 21.0.12.1 with PID 16676 (/home/insaf/OpenideProjects/CourseworkPartTwo/target/classes started by insaf in /home/insaf/OpenideProjects/CourseworkPartTwo)
+2026-12-07 20:15:34.751 INFO  com.aggregator.CourseworkPartTwoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 20:15:34.985 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.6.Final
+2026-12-07 20:15:35.981 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-07 20:15:35.994 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:15:35.997 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 20:15:35.997 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-07 20:15:36.044 INFO  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1195 ms
+2026-12-07 20:15:36.781 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:15:36.806 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-07 20:15:36.813 INFO  com.aggregator.CourseworkPartTwoApplication - Started CourseworkPartTwoApplication in 2.575 seconds (process running for 3.257)
+2026-12-07 20:15:50.933 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07 20:15:50.934 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-07 20:15:50.936 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-12-07 20:16:28.948 WARN  org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2026-12-07 20:16:47.608 WARN  com.aggregator.controller.exception.ExceptionController - Bad request: Unknown format: data/result.json
+2026-12-07 20:17:13.218 WARN  com.aggregator.controller.exception.ExceptionController - Bad request: Unknown format: json
+2026-12-07 20:17:28.902 INFO  org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 20:17:28.907 INFO  org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-07 20:18:49.720 INFO  com.aggregator.CourseworkPartTwoApplication - Starting CourseworkPartTwoApplication using Java 21.0.12.1 with PID 17077 (/home/insaf/OpenideProjects/CourseworkPartTwo/target/classes started by insaf in /home/insaf/OpenideProjects/CourseworkPartTwo)
+2026-12-07 20:18:49.725 INFO  com.aggregator.CourseworkPartTwoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 20:18:49.969 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.6.Final
+2026-12-07 20:18:51.014 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-07 20:18:51.026 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:18:51.028 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 20:18:51.028 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-07 20:18:51.070 INFO  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1227 ms
+2026-12-07 20:18:51.793 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:18:51.802 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-07 20:18:51.807 INFO  com.aggregator.CourseworkPartTwoApplication - Started CourseworkPartTwoApplication in 2.635 seconds (process running for 3.626)
+2026-12-07 20:18:59.501 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07 20:18:59.502 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-07 20:18:59.505 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-12-07 20:19:58.443 WARN  com.aggregator.controller.exception.ExceptionController - Bad request: no survey source provided
+2026-12-07 20:21:00.082 WARN  com.aggregator.controller.exception.ExceptionController - Bad request: Unknown format: csv
+2026-12-07 20:21:08.528 WARN  com.aggregator.controller.exception.ExceptionController - Bad request: Unknown format: json
+2026-12-07 20:21:34.307 WARN  com.aggregator.controller.exception.ExceptionController - Bad request: Unknown format: json
+2026-12-07 20:21:41.148 INFO  org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 20:21:41.152 INFO  org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-07 20:31:24.927 INFO  com.aggregator.CourseworkPartTwoApplication - Starting CourseworkPartTwoApplication using Java 21.0.12.1 with PID 17668 (/home/insaf/OpenideProjects/CourseworkPartTwo/target/classes started by insaf in /home/insaf/OpenideProjects/CourseworkPartTwo)
+2026-12-07 20:31:24.931 INFO  com.aggregator.CourseworkPartTwoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 20:31:25.026 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.context.annotation.internalConfigurationAnnotationProcessor'
+2026-12-07 20:31:25.040 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory'
+2026-12-07 20:31:25.157 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.6.Final
+2026-12-07 20:31:25.730 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'propertySourcesPlaceholderConfigurer'
+2026-12-07 20:31:25.737 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.context.event.internalEventListenerProcessor'
+2026-12-07 20:31:25.738 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'bootstrapExecutorAliasPostProcessor'
+2026-12-07 20:31:25.740 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'preserveErrorControllerTargetClassPostProcessor'
+2026-12-07 20:31:25.740 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'forceAutoProxyCreatorToUseClassProxying'
+2026-12-07 20:31:25.742 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.context.event.internalEventListenerFactory'
+2026-12-07 20:31:25.747 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.context.annotation.internalAutowiredAnnotationProcessor'
+2026-12-07 20:31:25.749 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.context.annotation.internalCommonAnnotationProcessor'
+2026-12-07 20:31:25.752 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor'
+2026-12-07 20:31:25.753 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.context.internalConfigurationPropertiesBinder'
+2026-12-07 20:31:25.756 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'methodValidationPostProcessor'
+2026-12-07 20:31:25.760 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'methodValidationPostProcessor' via factory method to bean named 'environment'
+2026-12-07 20:31:25.763 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter'
+2026-12-07 20:31:25.779 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.aop.framework.autoproxy.defaultProxyConfig'
+2026-12-07 20:31:25.789 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.aop.config.internalAutoProxyCreator'
+2026-12-07 20:31:25.794 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'webServerFactoryCustomizerBeanPostProcessor'
+2026-12-07 20:31:25.795 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'errorPageRegistrarBeanPostProcessor'
+2026-12-07 20:31:25.823 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'tomcatServletWebServerFactory'
+2026-12-07 20:31:25.824 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.tomcat.autoconfigure.servlet.TomcatServletWebServerAutoConfiguration'
+2026-12-07 20:31:25.827 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'server.tomcat-org.springframework.boot.tomcat.autoconfigure.TomcatServerProperties'
+2026-12-07 20:31:25.831 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.context.properties.BoundConfigurationProperties'
+2026-12-07 20:31:25.853 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.tomcat.autoconfigure.servlet.TomcatServletWebServerAutoConfiguration' via constructor to bean named 'server.tomcat-org.springframework.boot.tomcat.autoconfigure.TomcatServerProperties'
+2026-12-07 20:31:25.879 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'servletWebServerFactoryCustomizer'
+2026-12-07 20:31:25.879 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.web.server.autoconfigure.servlet.ServletWebServerConfiguration'
+2026-12-07 20:31:25.881 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'server-org.springframework.boot.web.server.autoconfigure.ServerProperties'
+2026-12-07 20:31:25.889 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'servletWebServerFactoryCustomizer' via factory method to bean named 'environment'
+2026-12-07 20:31:25.890 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'servletWebServerFactoryCustomizer' via factory method to bean named 'server-org.springframework.boot.web.server.autoconfigure.ServerProperties'
+2026-12-07 20:31:25.893 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'sslBundleRegistry'
+2026-12-07 20:31:25.894 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration'
+2026-12-07 20:31:25.894 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties'
+2026-12-07 20:31:25.897 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration' via constructor to bean named 'org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@3af17be2'
+2026-12-07 20:31:25.897 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration' via constructor to bean named 'spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties'
+2026-12-07 20:31:25.900 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'sslPropertiesSslBundleRegistrar'
+2026-12-07 20:31:25.900 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'fileWatcher'
+2026-12-07 20:31:25.902 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'sslPropertiesSslBundleRegistrar' via factory method to bean named 'fileWatcher'
+2026-12-07 20:31:25.907 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'webSocketWebServerCustomizer'
+2026-12-07 20:31:25.908 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.tomcat.autoconfigure.TomcatWebServerConfiguration$TomcatWebSocketConfiguration'
+2026-12-07 20:31:25.909 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'tomcatWebServerFactoryCustomizer'
+2026-12-07 20:31:25.910 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.tomcat.autoconfigure.TomcatWebServerConfiguration'
+2026-12-07 20:31:25.912 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'spring.web-org.springframework.boot.autoconfigure.web.WebProperties'
+2026-12-07 20:31:25.915 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'tomcatWebServerFactoryCustomizer' via factory method to bean named 'environment'
+2026-12-07 20:31:25.916 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'tomcatWebServerFactoryCustomizer' via factory method to bean named 'server-org.springframework.boot.web.server.autoconfigure.ServerProperties'
+2026-12-07 20:31:25.916 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'tomcatWebServerFactoryCustomizer' via factory method to bean named 'server.tomcat-org.springframework.boot.tomcat.autoconfigure.TomcatServerProperties'
+2026-12-07 20:31:25.916 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'tomcatWebServerFactoryCustomizer' via factory method to bean named 'spring.web-org.springframework.boot.autoconfigure.web.WebProperties'
+2026-12-07 20:31:25.918 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'tomcatServletWebServerFactoryCustomizer'
+2026-12-07 20:31:25.919 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'tomcatServletWebServerFactoryCustomizer' via factory method to bean named 'server.tomcat-org.springframework.boot.tomcat.autoconfigure.TomcatServerProperties'
+2026-12-07 20:31:25.944 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'errorPageCustomizer'
+2026-12-07 20:31:25.945 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration'
+2026-12-07 20:31:25.945 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration' via constructor to bean named 'spring.web-org.springframework.boot.autoconfigure.web.WebProperties'
+2026-12-07 20:31:25.947 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'dispatcherServletRegistration'
+2026-12-07 20:31:25.947 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.webmvc.autoconfigure.DispatcherServletAutoConfiguration$DispatcherServletRegistrationConfiguration'
+2026-12-07 20:31:25.948 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'dispatcherServlet'
+2026-12-07 20:31:25.948 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.webmvc.autoconfigure.DispatcherServletAutoConfiguration$DispatcherServletConfiguration'
+2026-12-07 20:31:25.950 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'spring.mvc-org.springframework.boot.webmvc.autoconfigure.WebMvcProperties'
+2026-12-07 20:31:25.953 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'dispatcherServlet' via factory method to bean named 'spring.mvc-org.springframework.boot.webmvc.autoconfigure.WebMvcProperties'
+2026-12-07 20:31:25.962 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'dispatcherServletRegistration' via factory method to bean named 'dispatcherServlet'
+2026-12-07 20:31:25.962 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'dispatcherServletRegistration' via factory method to bean named 'spring.mvc-org.springframework.boot.webmvc.autoconfigure.WebMvcProperties'
+2026-12-07 20:31:25.965 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'multipartConfigElement'
+2026-12-07 20:31:25.965 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.servlet.autoconfigure.MultipartAutoConfiguration'
+2026-12-07 20:31:25.966 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'spring.servlet.multipart-org.springframework.boot.servlet.autoconfigure.MultipartProperties'
+2026-12-07 20:31:25.970 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.servlet.autoconfigure.MultipartAutoConfiguration' via constructor to bean named 'spring.servlet.multipart-org.springframework.boot.servlet.autoconfigure.MultipartProperties'
+2026-12-07 20:31:25.974 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'errorPageCustomizer' via factory method to bean named 'dispatcherServletRegistration'
+2026-12-07 20:31:26.114 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-07 20:31:26.137 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:31:26.142 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 20:31:26.143 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-07 20:31:26.207 INFO  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1199 ms
+2026-12-07 20:31:26.215 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'requestContextFilter'
+2026-12-07 20:31:26.218 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'formContentFilter'
+2026-12-07 20:31:26.218 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.webmvc.autoconfigure.WebMvcAutoConfiguration'
+2026-12-07 20:31:26.227 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'characterEncodingFilter'
+2026-12-07 20:31:26.227 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.servlet.autoconfigure.HttpEncodingAutoConfiguration'
+2026-12-07 20:31:26.229 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'spring.servlet.encoding-org.springframework.boot.servlet.autoconfigure.ServletEncodingProperties'
+2026-12-07 20:31:26.233 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'characterEncodingFilter' via factory method to bean named 'spring.servlet.encoding-org.springframework.boot.servlet.autoconfigure.ServletEncodingProperties'
+2026-12-07 20:31:26.295 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'courseworkPartTwoApplication'
+2026-12-07 20:31:26.297 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'httpConfig'
+2026-12-07 20:31:26.300 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'jacksonConfig'
+2026-12-07 20:31:26.301 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'pollingConfig'
+2026-12-07 20:31:26.313 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'sourceConfig'
+2026-12-07 20:31:26.315 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'storageConfig'
+2026-12-07 20:31:26.317 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'sourcesProperties'
+2026-12-07 20:31:26.332 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'storageProperties'
+2026-12-07 20:31:26.336 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'dataController'
+2026-12-07 20:31:26.344 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'jsonStorage'
+2026-12-07 20:31:26.347 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'objectMapper'
+2026-12-07 20:31:26.534 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'jsonStorage' via factory method to bean named 'objectMapper'
+2026-12-07 20:31:26.537 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'csvStorage'
+2026-12-07 20:31:26.539 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'csvStorage' via factory method to bean named 'objectMapper'
+2026-12-07 20:31:26.543 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'dataController' via constructor to bean named 'jsonStorage'
+2026-12-07 20:31:26.543 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'dataController' via constructor to bean named 'csvStorage'
+2026-12-07 20:31:26.547 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'pollingController'
+2026-12-07 20:31:26.550 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'pollingScheduler'
+2026-12-07 20:31:26.552 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'scheduledExecutorService'
+2026-12-07 20:31:26.557 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'frankfurterSource'
+2026-12-07 20:31:26.558 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'httpClientWrapper'
+2026-12-07 20:31:26.744 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'frankfurterSource' via factory method to bean named 'httpClientWrapper'
+2026-12-07 20:31:26.744 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'frankfurterSource' via factory method to bean named 'objectMapper'
+2026-12-07 20:31:26.746 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'jsonPlaceholderSource'
+2026-12-07 20:31:26.747 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'jsonPlaceholderSource' via factory method to bean named 'httpClientWrapper'
+2026-12-07 20:31:26.747 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'jsonPlaceholderSource' via factory method to bean named 'objectMapper'
+2026-12-07 20:31:26.749 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'openMeteoSource'
+2026-12-07 20:31:26.750 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'openMeteoSource' via factory method to bean named 'httpClientWrapper'
+2026-12-07 20:31:26.750 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'openMeteoSource' via factory method to bean named 'objectMapper'
+2026-12-07 20:31:26.754 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'pollingScheduler' via constructor to bean named 'scheduledExecutorService'
+2026-12-07 20:31:26.754 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'pollingScheduler' via constructor to bean named 'sourcesProperties'
+2026-12-07 20:31:26.754 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'pollingScheduler' via constructor to bean named 'storageProperties'
+2026-12-07 20:31:26.754 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'pollingScheduler' via constructor to bean named 'pollingConfig'
+2026-12-07 20:31:26.754 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'pollingScheduler' via constructor to bean named 'frankfurterSource'
+2026-12-07 20:31:26.754 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'pollingScheduler' via constructor to bean named 'jsonPlaceholderSource'
+2026-12-07 20:31:26.754 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'pollingScheduler' via constructor to bean named 'openMeteoSource'
+2026-12-07 20:31:26.754 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'pollingScheduler' via constructor to bean named 'jsonStorage'
+2026-12-07 20:31:26.754 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'pollingScheduler' via constructor to bean named 'csvStorage'
+2026-12-07 20:31:26.759 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'pollingController' via constructor to bean named 'pollingScheduler'
+2026-12-07 20:31:26.760 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'pollingController' via constructor to bean named 'pollingConfig'
+2026-12-07 20:31:26.760 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'exceptionController'
+2026-12-07 20:31:26.764 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'storagesByFormat'
+2026-12-07 20:31:26.764 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'storagesByFormat' via factory method to bean named 'jsonStorage'
+2026-12-07 20:31:26.765 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'storagesByFormat' via factory method to bean named 'csvStorage'
+2026-12-07 20:31:26.766 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.AutoConfigurationPackages'
+2026-12-07 20:31:26.769 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.context.MessageSourceAutoConfiguration'
+2026-12-07 20:31:26.771 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'resourceBasedMessageSourceConfigurer'
+2026-12-07 20:31:26.773 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'spring.messages-org.springframework.boot.autoconfigure.context.MessageSourceProperties'
+2026-12-07 20:31:26.778 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'resourceBasedMessageSourceConfigurer' via factory method to bean named 'spring.messages-org.springframework.boot.autoconfigure.context.MessageSourceProperties'
+2026-12-07 20:31:26.779 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration'
+2026-12-07 20:31:26.779 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.webmvc.autoconfigure.DispatcherServletAutoConfiguration'
+2026-12-07 20:31:26.780 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$ThreadPoolTaskExecutorBuilderConfiguration'
+2026-12-07 20:31:26.781 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'threadPoolTaskExecutorBuilder'
+2026-12-07 20:31:26.782 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties'
+2026-12-07 20:31:26.785 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'threadPoolTaskExecutorBuilder' via factory method to bean named 'spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties'
+2026-12-07 20:31:26.790 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration'
+2026-12-07 20:31:26.793 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration' via constructor to bean named 'spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties'
+2026-12-07 20:31:26.795 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'simpleAsyncTaskExecutorBuilder'
+2026-12-07 20:31:26.799 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$BootstrapExecutorConfiguration'
+2026-12-07 20:31:26.799 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration'
+2026-12-07 20:31:26.801 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.validation.autoconfigure.ValidationAutoConfiguration'
+2026-12-07 20:31:26.803 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'defaultValidator'
+2026-12-07 20:31:26.805 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'defaultValidator' via factory method to bean named 'org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@3af17be2'
+2026-12-07 20:31:26.820 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration$WhitelabelErrorViewConfiguration'
+2026-12-07 20:31:26.827 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'error'
+2026-12-07 20:31:26.829 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'beanNameViewResolver'
+2026-12-07 20:31:26.831 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration$DefaultErrorViewResolverConfiguration'
+2026-12-07 20:31:26.831 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration$DefaultErrorViewResolverConfiguration' via constructor to bean named 'org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@3af17be2'
+2026-12-07 20:31:26.831 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration$DefaultErrorViewResolverConfiguration' via constructor to bean named 'spring.web-org.springframework.boot.autoconfigure.web.WebProperties'
+2026-12-07 20:31:26.832 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'conventionErrorViewResolver'
+2026-12-07 20:31:26.834 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'errorAttributes'
+2026-12-07 20:31:26.837 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'basicErrorController'
+2026-12-07 20:31:26.837 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'basicErrorController' via factory method to bean named 'errorAttributes'
+2026-12-07 20:31:26.841 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.webmvc.autoconfigure.WebMvcAutoConfiguration$EnableWebMvcConfiguration'
+2026-12-07 20:31:26.844 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.webmvc.autoconfigure.WebMvcAutoConfiguration$EnableWebMvcConfiguration' via constructor to bean named 'spring.mvc-org.springframework.boot.webmvc.autoconfigure.WebMvcProperties'
+2026-12-07 20:31:26.845 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.webmvc.autoconfigure.WebMvcAutoConfiguration$EnableWebMvcConfiguration' via constructor to bean named 'spring.web-org.springframework.boot.autoconfigure.web.WebProperties'
+2026-12-07 20:31:26.845 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.webmvc.autoconfigure.WebMvcAutoConfiguration$EnableWebMvcConfiguration' via constructor to bean named 'org.springframework.beans.factory.support.DefaultListableBeanFactory@7668d560'
+2026-12-07 20:31:26.852 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.webmvc.autoconfigure.WebMvcAutoConfiguration$WebMvcAutoConfigurationAdapter'
+2026-12-07 20:31:26.854 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.webmvc.autoconfigure.WebMvcAutoConfiguration$WebMvcAutoConfigurationAdapter' via constructor to bean named 'spring.web-org.springframework.boot.autoconfigure.web.WebProperties'
+2026-12-07 20:31:26.854 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.webmvc.autoconfigure.WebMvcAutoConfiguration$WebMvcAutoConfigurationAdapter' via constructor to bean named 'spring.mvc-org.springframework.boot.webmvc.autoconfigure.WebMvcProperties'
+2026-12-07 20:31:26.854 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.webmvc.autoconfigure.WebMvcAutoConfiguration$WebMvcAutoConfigurationAdapter' via constructor to bean named 'org.springframework.beans.factory.support.DefaultListableBeanFactory@7668d560'
+2026-12-07 20:31:26.862 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'welcomePageHandlerMapping'
+2026-12-07 20:31:26.864 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'mvcConversionService'
+2026-12-07 20:31:26.870 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'mvcResourceUrlProvider'
+2026-12-07 20:31:26.873 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'welcomePageHandlerMapping' via factory method to bean named 'org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@3af17be2'
+2026-12-07 20:31:26.873 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'welcomePageHandlerMapping' via factory method to bean named 'mvcConversionService'
+2026-12-07 20:31:26.873 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'welcomePageHandlerMapping' via factory method to bean named 'mvcResourceUrlProvider'
+2026-12-07 20:31:26.890 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'welcomePageNotAcceptableHandlerMapping'
+2026-12-07 20:31:26.891 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'welcomePageNotAcceptableHandlerMapping' via factory method to bean named 'org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@3af17be2'
+2026-12-07 20:31:26.891 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'welcomePageNotAcceptableHandlerMapping' via factory method to bean named 'mvcConversionService'
+2026-12-07 20:31:26.891 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'welcomePageNotAcceptableHandlerMapping' via factory method to bean named 'mvcResourceUrlProvider'
+2026-12-07 20:31:26.893 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'localeResolver'
+2026-12-07 20:31:26.895 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'flashMapManager'
+2026-12-07 20:31:26.900 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'viewNameTranslator'
+2026-12-07 20:31:26.904 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'mvcValidator'
+2026-12-07 20:31:26.909 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'requestMappingHandlerMapping'
+2026-12-07 20:31:26.913 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'mvcContentNegotiationManager'
+2026-12-07 20:31:26.917 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'stringHttpMessageConvertersCustomizer'
+2026-12-07 20:31:26.917 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration$StringHttpMessageConverterConfiguration'
+2026-12-07 20:31:26.918 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'spring.http.converters-org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersProperties'
+2026-12-07 20:31:26.920 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'stringHttpMessageConvertersCustomizer' via factory method to bean named 'spring.http.converters-org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersProperties'
+2026-12-07 20:31:26.922 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'jacksonJsonHttpMessageConvertersCustomizer'
+2026-12-07 20:31:26.922 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration$JacksonJsonHttpMessageConverterConfiguration'
+2026-12-07 20:31:26.925 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'jacksonJsonMapper'
+2026-12-07 20:31:26.925 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration'
+2026-12-07 20:31:26.928 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'jsonFactory'
+2026-12-07 20:31:26.931 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'standardJsonFactoryBuilderCustomizer'
+2026-12-07 20:31:26.931 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonJsonCustomizerConfiguration'
+2026-12-07 20:31:26.932 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'spring.jackson-org.springframework.boot.jackson.autoconfigure.JacksonProperties'
+2026-12-07 20:31:26.937 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonJsonCustomizerConfiguration' via constructor to bean named 'spring.jackson-org.springframework.boot.jackson.autoconfigure.JacksonProperties'
+2026-12-07 20:31:26.950 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'jsonMapperBuilder' via factory method to bean named 'jsonFactory'
+2026-12-07 20:31:26.952 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'problemDetailJsonMapperBuilderCustomizer'
+2026-12-07 20:31:26.952 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JsonProblemDetailsConfiguration'
+2026-12-07 20:31:26.955 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'standardJsonMapperBuilderCustomizer'
+2026-12-07 20:31:26.957 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'standardJsonMapperBuilderCustomizer' via factory method to bean named 'org.springframework.beans.factory.support.DefaultListableBeanFactory@7668d560'
+2026-12-07 20:31:26.959 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'jacksonMixinModule'
+2026-12-07 20:31:26.960 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonMixinConfiguration'
+2026-12-07 20:31:26.961 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'jacksonMixinModuleEntries'
+2026-12-07 20:31:26.961 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'jacksonMixinModuleEntries' via factory method to bean named 'org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@3af17be2'
+2026-12-07 20:31:26.969 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'jacksonMixinModule' via factory method to bean named 'org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@3af17be2'
+2026-12-07 20:31:26.969 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'jacksonMixinModule' via factory method to bean named 'jacksonMixinModuleEntries'
+2026-12-07 20:31:26.977 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'jsonComponentModule'
+2026-12-07 20:31:26.994 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'jacksonJsonMapper' via factory method to bean named 'jsonMapperBuilder'
+2026-12-07 20:31:27.005 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'jacksonJsonHttpMessageConvertersCustomizer' via factory method to bean named 'jacksonJsonMapper'
+2026-12-07 20:31:27.007 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'serverConvertersCustomizer'
+2026-12-07 20:31:27.007 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration'
+2026-12-07 20:31:27.023 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'mvcApiVersionStrategy'
+2026-12-07 20:31:27.035 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'requestMappingHandlerMapping' via factory method to bean named 'mvcContentNegotiationManager'
+2026-12-07 20:31:27.035 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'requestMappingHandlerMapping' via factory method to bean named 'mvcApiVersionStrategy'
+2026-12-07 20:31:27.035 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'requestMappingHandlerMapping' via factory method to bean named 'mvcConversionService'
+2026-12-07 20:31:27.035 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'requestMappingHandlerMapping' via factory method to bean named 'mvcResourceUrlProvider'
+2026-12-07 20:31:27.111 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'mvcPatternParser'
+2026-12-07 20:31:27.113 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'mvcUrlPathHelper'
+2026-12-07 20:31:27.115 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'mvcPathMatcher'
+2026-12-07 20:31:27.116 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'viewControllerHandlerMapping'
+2026-12-07 20:31:27.118 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'viewControllerHandlerMapping' via factory method to bean named 'mvcConversionService'
+2026-12-07 20:31:27.118 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'viewControllerHandlerMapping' via factory method to bean named 'mvcResourceUrlProvider'
+2026-12-07 20:31:27.119 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'beanNameHandlerMapping'
+2026-12-07 20:31:27.120 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'beanNameHandlerMapping' via factory method to bean named 'mvcConversionService'
+2026-12-07 20:31:27.121 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'beanNameHandlerMapping' via factory method to bean named 'mvcResourceUrlProvider'
+2026-12-07 20:31:27.123 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'routerFunctionMapping'
+2026-12-07 20:31:27.124 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'routerFunctionMapping' via factory method to bean named 'mvcConversionService'
+2026-12-07 20:31:27.125 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'routerFunctionMapping' via factory method to bean named 'mvcResourceUrlProvider'
+2026-12-07 20:31:27.125 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'routerFunctionMapping' via factory method to bean named 'mvcApiVersionStrategy'
+2026-12-07 20:31:27.130 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'resourceHandlerMapping'
+2026-12-07 20:31:27.131 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'resourceHandlerMapping' via factory method to bean named 'mvcContentNegotiationManager'
+2026-12-07 20:31:27.131 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'resourceHandlerMapping' via factory method to bean named 'mvcConversionService'
+2026-12-07 20:31:27.131 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'resourceHandlerMapping' via factory method to bean named 'mvcResourceUrlProvider'
+2026-12-07 20:31:27.145 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'defaultServletHandlerMapping'
+2026-12-07 20:31:27.146 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'requestMappingHandlerAdapter'
+2026-12-07 20:31:27.148 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'requestMappingHandlerAdapter' via factory method to bean named 'mvcContentNegotiationManager'
+2026-12-07 20:31:27.149 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'requestMappingHandlerAdapter' via factory method to bean named 'mvcConversionService'
+2026-12-07 20:31:27.149 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'requestMappingHandlerAdapter' via factory method to bean named 'mvcValidator'
+2026-12-07 20:31:27.188 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'mvcViewResolver'
+2026-12-07 20:31:27.189 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'mvcViewResolver' via factory method to bean named 'mvcContentNegotiationManager'
+2026-12-07 20:31:27.192 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'defaultViewResolver'
+2026-12-07 20:31:27.198 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'viewResolver'
+2026-12-07 20:31:27.199 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'viewResolver' via factory method to bean named 'org.springframework.beans.factory.support.DefaultListableBeanFactory@7668d560'
+2026-12-07 20:31:27.201 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'viewResolver'
+2026-12-07 20:31:27.210 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'handlerFunctionAdapter'
+2026-12-07 20:31:27.212 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'mvcUriComponentsContributor'
+2026-12-07 20:31:27.213 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'mvcUriComponentsContributor' via factory method to bean named 'mvcConversionService'
+2026-12-07 20:31:27.213 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'mvcUriComponentsContributor' via factory method to bean named 'requestMappingHandlerAdapter'
+2026-12-07 20:31:27.215 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'httpRequestHandlerAdapter'
+2026-12-07 20:31:27.216 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'simpleControllerHandlerAdapter'
+2026-12-07 20:31:27.218 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'handlerExceptionResolver'
+2026-12-07 20:31:27.218 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'handlerExceptionResolver' via factory method to bean named 'mvcContentNegotiationManager'
+2026-12-07 20:31:27.228 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.aop.AopAutoConfiguration$ClassProxyingConfiguration'
+2026-12-07 20:31:27.229 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.aop.AopAutoConfiguration'
+2026-12-07 20:31:27.230 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration'
+2026-12-07 20:31:27.231 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'applicationAvailability'
+2026-12-07 20:31:27.233 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration'
+2026-12-07 20:31:27.233 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration'
+2026-12-07 20:31:27.234 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'lifecycleProcessor'
+2026-12-07 20:31:27.235 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties'
+2026-12-07 20:31:27.236 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'lifecycleProcessor' via factory method to bean named 'spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties'
+2026-12-07 20:31:27.238 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration'
+2026-12-07 20:31:27.240 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties'
+2026-12-07 20:31:27.242 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration' via constructor to bean named 'spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties'
+2026-12-07 20:31:27.242 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$ThreadPoolTaskSchedulerBuilderConfiguration'
+2026-12-07 20:31:27.243 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'threadPoolTaskSchedulerBuilder'
+2026-12-07 20:31:27.244 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties'
+2026-12-07 20:31:27.246 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'threadPoolTaskSchedulerBuilder' via factory method to bean named 'spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties'
+2026-12-07 20:31:27.248 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration'
+2026-12-07 20:31:27.249 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Autowiring by type from bean name 'org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration' via constructor to bean named 'spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties'
+2026-12-07 20:31:27.250 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'simpleAsyncTaskSchedulerBuilder'
+2026-12-07 20:31:27.254 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskSchedulingAutoConfiguration'
+2026-12-07 20:31:27.255 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration'
+2026-12-07 20:31:27.255 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'org.springframework.boot.http.converter.autoconfigure.Jackson2HttpMessageConvertersConfiguration'
+2026-12-07 20:31:27.256 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'clientConvertersCustomizer'
+2026-12-07 20:31:27.257 DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory - Creating shared instance of singleton bean 'multipartResolver'
+2026-12-07 20:31:27.271 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:31:27.290 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-07 20:31:27.297 INFO  com.aggregator.CourseworkPartTwoApplication - Started CourseworkPartTwoApplication in 2.896 seconds (process running for 3.766)
+2026-12-07 20:31:46.570 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07 20:31:46.571 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-07 20:31:46.574 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-12-07 20:33:25.075 INFO  org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 20:33:25.081 INFO  org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-07 20:33:25.086 DEBUG org.springframework.beans.factory.support.DisposableBeanAdapter - Custom destroy method 'shutdown' on bean with name 'scheduledExecutorService' completed
+2026-12-07 20:39:52.817 INFO  com.aggregator.CourseworkPartTwoApplication - Starting CourseworkPartTwoApplication using Java 21.0.12.1 with PID 18082 (/home/insaf/OpenideProjects/CourseworkPartTwo/target/classes started by insaf in /home/insaf/OpenideProjects/CourseworkPartTwo)
+2026-12-07 20:39:52.822 INFO  com.aggregator.CourseworkPartTwoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 20:39:53.031 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.6.Final
+2026-12-07 20:39:54.372 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-07 20:39:54.385 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:39:54.387 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 20:39:54.387 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-07 20:39:54.431 INFO  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1531 ms
+2026-12-07 20:39:55.121 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:39:55.136 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-07 20:39:55.151 INFO  com.aggregator.CourseworkPartTwoApplication - Started CourseworkPartTwoApplication in 2.823 seconds (process running for 3.508)
+2026-12-07 20:39:59.817 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07 20:39:59.818 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-07 20:39:59.820 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-12-07 20:40:05.850 INFO  com.aggregator.scheduler.PollingScheduler - Polling started. Threads: 4, Interval: 10s, Format: json
+2026-12-07 20:40:05.855 WARN  com.aggregator.controller.exception.ExceptionController - Internal error: Cannot invoke "java.util.List.iterator()" because "paramSets" is null
+2026-12-07 20:40:48.048 WARN  com.aggregator.controller.exception.ExceptionController - Conflict error: polling is already running
+2026-12-07 20:40:53.656 INFO  org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 20:40:53.660 INFO  org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-07 20:45:08.684 INFO  com.aggregator.CourseworkPartTwoApplication - Starting CourseworkPartTwoApplication using Java 21.0.12.1 with PID 18450 (/home/insaf/OpenideProjects/CourseworkPartTwo/target/classes started by insaf in /home/insaf/OpenideProjects/CourseworkPartTwo)
+2026-12-07 20:45:08.689 INFO  com.aggregator.CourseworkPartTwoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 20:45:08.922 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.6.Final
+2026-12-07 20:45:10.100 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-07 20:45:10.120 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:45:10.122 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 20:45:10.123 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-07 20:45:10.163 INFO  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1388 ms
+2026-12-07 20:45:10.908 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-12-07 20:45:10.922 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-07 20:45:10.928 INFO  com.aggregator.CourseworkPartTwoApplication - Started CourseworkPartTwoApplication in 2.737 seconds (process running for 3.394)
+2026-12-07 20:45:20.437 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07 20:45:20.437 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-07 20:45:20.439 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-12-07 20:45:26.277 WARN  com.aggregator.controller.exception.ExceptionController - Internal error: Cannot invoke "Object.hashCode()" because "pk" is null
+2026-12-07 20:45:37.138 INFO  com.aggregator.scheduler.PollingScheduler - Polling started. Threads: 4, Interval: 10s, Format: json
+2026-12-07 20:45:37.139 WARN  com.aggregator.scheduler.PollingScheduler - No params found for source frankfurter. Using default empty map.
+2026-12-07 20:45:37.140 WARN  com.aggregator.scheduler.PollingScheduler - No params found for source jsonplaceholder. Using default empty map.
+2026-12-07 20:45:37.140 INFO  com.aggregator.scheduler.PollingScheduler - [START] source=frankfurter params={}
+2026-12-07 20:45:37.140 INFO  com.aggregator.scheduler.PollingScheduler - tasks successfully added
+2026-12-07 20:45:37.140 INFO  com.aggregator.scheduler.PollingScheduler - [START] source=jsonplaceholder params={}
+2026-12-07 20:45:37.142 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [START] HTTP GET https://jsonplaceholder.typicode.com/posts?_limit=5
+2026-12-07 20:45:37.142 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [START] HTTP GET https://api.frankfurter.app/latest?base=USD&symbols=EUR%2CGBP
+2026-12-07 20:45:37.850 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [END] HTTP GET https://jsonplaceholder.typicode.com/posts?_limit=5 -> 200 in 708 ms
+2026-12-07 20:45:37.893 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [END] HTTP GET https://api.frankfurter.app/latest?base=USD&symbols=EUR%2CGBP -> 200 in 750 ms
+2026-12-07 20:45:38.160 INFO  com.aggregator.core.storage.JsonStorage - Saved 5 items to data/result.json (mode=APPEND)
+2026-12-07 20:45:38.161 INFO  com.aggregator.scheduler.PollingScheduler - [END] source=jsonplaceholder params={} OK in 1020 ms
+2026-12-07 20:45:38.180 INFO  com.aggregator.core.storage.JsonStorage - Saved 1 items to data/result.json (mode=APPEND)
+2026-12-07 20:45:38.180 INFO  com.aggregator.scheduler.PollingScheduler - [END] source=frankfurter params={} OK in 1040 ms
+2026-12-07 20:45:48.161 INFO  com.aggregator.scheduler.PollingScheduler - [START] source=jsonplaceholder params={}
+2026-12-07 20:45:48.161 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [START] HTTP GET https://jsonplaceholder.typicode.com/posts?_limit=5
+2026-12-07 20:45:48.180 INFO  com.aggregator.scheduler.PollingScheduler - [START] source=frankfurter params={}
+2026-12-07 20:45:48.181 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [START] HTTP GET https://api.frankfurter.app/latest?base=USD&symbols=EUR%2CGBP
+2026-12-07 20:45:48.184 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [END] HTTP GET https://jsonplaceholder.typicode.com/posts?_limit=5 -> 200 in 23 ms
+2026-12-07 20:45:48.189 INFO  com.aggregator.core.storage.JsonStorage - Saved 5 items to data/result.json (mode=APPEND)
+2026-12-07 20:45:48.190 INFO  com.aggregator.scheduler.PollingScheduler - [END] source=jsonplaceholder params={} OK in 29 ms
+2026-12-07 20:45:48.224 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [END] HTTP GET https://api.frankfurter.app/latest?base=USD&symbols=EUR%2CGBP -> 200 in 43 ms
+2026-12-07 20:45:48.230 INFO  com.aggregator.core.storage.JsonStorage - Saved 1 items to data/result.json (mode=APPEND)
+2026-12-07 20:45:48.230 INFO  com.aggregator.scheduler.PollingScheduler - [END] source=frankfurter params={} OK in 49 ms
+2026-12-07 20:45:58.190 INFO  com.aggregator.scheduler.PollingScheduler - [START] source=jsonplaceholder params={}
+2026-12-07 20:45:58.191 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [START] HTTP GET https://jsonplaceholder.typicode.com/posts?_limit=5
+2026-12-07 20:45:58.210 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [END] HTTP GET https://jsonplaceholder.typicode.com/posts?_limit=5 -> 200 in 19 ms
+2026-12-07 20:45:58.217 INFO  com.aggregator.core.storage.JsonStorage - Saved 5 items to data/result.json (mode=APPEND)
+2026-12-07 20:45:58.218 INFO  com.aggregator.scheduler.PollingScheduler - [END] source=jsonplaceholder params={} OK in 27 ms
+2026-12-07 20:45:58.231 INFO  com.aggregator.scheduler.PollingScheduler - [START] source=frankfurter params={}
+2026-12-07 20:45:58.231 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [START] HTTP GET https://api.frankfurter.app/latest?base=USD&symbols=EUR%2CGBP
+2026-12-07 20:45:58.279 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [END] HTTP GET https://api.frankfurter.app/latest?base=USD&symbols=EUR%2CGBP -> 200 in 48 ms
+2026-12-07 20:45:58.286 INFO  com.aggregator.core.storage.JsonStorage - Saved 1 items to data/result.json (mode=APPEND)
+2026-12-07 20:45:58.286 INFO  com.aggregator.scheduler.PollingScheduler - [END] source=frankfurter params={} OK in 55 ms
+2026-12-07 20:46:01.571 WARN  org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2026-12-07 20:46:08.218 INFO  com.aggregator.scheduler.PollingScheduler - [START] source=jsonplaceholder params={}
+2026-12-07 20:46:08.218 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [START] HTTP GET https://jsonplaceholder.typicode.com/posts?_limit=5
+2026-12-07 20:46:08.287 INFO  com.aggregator.scheduler.PollingScheduler - [START] source=frankfurter params={}
+2026-12-07 20:46:08.288 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [START] HTTP GET https://api.frankfurter.app/latest?base=USD&symbols=EUR%2CGBP
+2026-12-07 20:46:08.348 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [END] HTTP GET https://api.frankfurter.app/latest?base=USD&symbols=EUR%2CGBP -> 200 in 60 ms
+2026-12-07 20:46:08.355 INFO  com.aggregator.core.storage.JsonStorage - Saved 1 items to data/result.json (mode=APPEND)
+2026-12-07 20:46:08.355 INFO  com.aggregator.scheduler.PollingScheduler - [END] source=frankfurter params={} OK in 68 ms
+2026-12-07 20:46:18.355 INFO  com.aggregator.scheduler.PollingScheduler - [START] source=frankfurter params={}
+2026-12-07 20:46:18.356 INFO  com.aggregator.core.http.JavaHttpClientWrapper - [START] HTTP GET https://api.frankfurter.app/latest?base=USD&symbols=EUR%2CGBP
+2026-12-07 20:46:18.601 WARN  org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2026-12-07 20:46:28.358 ERROR com.aggregator.core.http.JavaHttpClientWrapper - [END] HTTP GET https://api.frankfurter.app/latest?base=USD&symbols=EUR%2CGBP failed in 10002 ms: request timed out
+2026-12-07 20:46:29.503 WARN  com.aggregator.controller.exception.ExceptionController - Bad request: Unknown format: data/result.json
+2026-12-07 20:46:48.650 INFO  org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 20:46:48.654 INFO  org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete

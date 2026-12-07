@@ -3,6 +3,7 @@ package com.aggregator.controller;
 import com.aggregator.core.model.AggregatedItem;
 import com.aggregator.core.storage.Storage;
 import com.aggregator.entity.CreateResponse;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
@@ -20,7 +21,7 @@ import java.util.Map;
 public class DataController {
     private final Map<String, Storage> storages;
 
-    public DataController(Map<String, Storage> storages) {
+    public DataController(@Qualifier("storagesByFormat") Map<String, Storage> storages) {
         this.storages = storages;
     }
 

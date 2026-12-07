@@ -1,0 +1,180 @@
+[ {
+  "source" : "jsonplaceholder",
+  "title" : "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 1,
+    "body" : "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+  },
+  "fetchedAt" : "2026-12-07T17:45:38.109960707Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "qui est esse",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 2,
+    "body" : "est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis\nqui aperiam non debitis possimus qui neque nisi nulla"
+  },
+  "fetchedAt" : "2026-12-07T17:45:38.109979371Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "ea molestias quasi exercitationem repellat qui ipsa sit aut",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 3,
+    "body" : "et iusto sed quo iure\nvoluptatem occaecati omnis eligendi aut ad\nvoluptatem doloribus vel accusantium quis pariatur\nmolestiae porro eius odio et labore et velit aut"
+  },
+  "fetchedAt" : "2026-12-07T17:45:38.109981385Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "eum et est occaecati",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 4,
+    "body" : "ullam et saepe reiciendis voluptatem adipisci\nsit amet autem assumenda provident rerum culpa\nquis hic commodi nesciunt rem tenetur doloremque ipsam iure\nquis sunt voluptatem rerum illo velit"
+  },
+  "fetchedAt" : "2026-12-07T17:45:38.109982637Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "nesciunt quas odio",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 5,
+    "body" : "repudiandae veniam quaerat sunt sed\nalias aut fugiat sit autem sed est\nvoluptatem omnis possimus esse voluptatibus quis\nest aut tenetur dolor neque"
+  },
+  "fetchedAt" : "2026-12-07T17:45:38.109983860Z"
+}, {
+  "source" : "frankfurter",
+  "title" : "Rates for USD on 2026-12-07",
+  "attributes" : {
+    "base" : "USD",
+    "amount" : 1.0,
+    "date" : "2026-12-07",
+    "EUR" : 0.92039,
+    "GBP" : 0.77009
+  },
+  "fetchedAt" : "2026-12-07T17:45:38.113540468Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 1,
+    "body" : "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+  },
+  "fetchedAt" : "2026-12-07T17:45:48.185759512Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "qui est esse",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 2,
+    "body" : "est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis\nqui aperiam non debitis possimus qui neque nisi nulla"
+  },
+  "fetchedAt" : "2026-12-07T17:45:48.185763399Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "ea molestias quasi exercitationem repellat qui ipsa sit aut",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 3,
+    "body" : "et iusto sed quo iure\nvoluptatem occaecati omnis eligendi aut ad\nvoluptatem doloribus vel accusantium quis pariatur\nmolestiae porro eius odio et labore et velit aut"
+  },
+  "fetchedAt" : "2026-12-07T17:45:48.185764742Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "eum et est occaecati",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 4,
+    "body" : "ullam et saepe reiciendis voluptatem adipisci\nsit amet autem assumenda provident rerum culpa\nquis hic commodi nesciunt rem tenetur doloremque ipsam iure\nquis sunt voluptatem rerum illo velit"
+  },
+  "fetchedAt" : "2026-12-07T17:45:48.185765944Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "nesciunt quas odio",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 5,
+    "body" : "repudiandae veniam quaerat sunt sed\nalias aut fugiat sit autem sed est\nvoluptatem omnis possimus esse voluptatibus quis\nest aut tenetur dolor neque"
+  },
+  "fetchedAt" : "2026-12-07T17:45:48.185767126Z"
+}, {
+  "source" : "frankfurter",
+  "title" : "Rates for USD on 2026-12-07",
+  "attributes" : {
+    "base" : "USD",
+    "amount" : 1.0,
+    "date" : "2026-12-07",
+    "EUR" : 0.92039,
+    "GBP" : 0.77009
+  },
+  "fetchedAt" : "2026-12-07T17:45:48.225249218Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 1,
+    "body" : "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+  },
+  "fetchedAt" : "2026-12-07T17:45:58.212190427Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "qui est esse",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 2,
+    "body" : "est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis\nqui aperiam non debitis possimus qui neque nisi nulla"
+  },
+  "fetchedAt" : "2026-12-07T17:45:58.212198833Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "ea molestias quasi exercitationem repellat qui ipsa sit aut",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 3,
+    "body" : "et iusto sed quo iure\nvoluptatem occaecati omnis eligendi aut ad\nvoluptatem doloribus vel accusantium quis pariatur\nmolestiae porro eius odio et labore et velit aut"
+  },
+  "fetchedAt" : "2026-12-07T17:45:58.212201007Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "eum et est occaecati",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 4,
+    "body" : "ullam et saepe reiciendis voluptatem adipisci\nsit amet autem assumenda provident rerum culpa\nquis hic commodi nesciunt rem tenetur doloremque ipsam iure\nquis sunt voluptatem rerum illo velit"
+  },
+  "fetchedAt" : "2026-12-07T17:45:58.212203020Z"
+}, {
+  "source" : "jsonplaceholder",
+  "title" : "nesciunt quas odio",
+  "attributes" : {
+    "userId" : 1,
+    "id" : 5,
+    "body" : "repudiandae veniam quaerat sunt sed\nalias aut fugiat sit autem sed est\nvoluptatem omnis possimus esse voluptatibus quis\nest aut tenetur dolor neque"
+  },
+  "fetchedAt" : "2026-12-07T17:45:58.212205024Z"
+}, {
+  "source" : "frankfurter",
+  "title" : "Rates for USD on 2026-12-07",
+  "attributes" : {
+    "base" : "USD",
+    "amount" : 1.0,
+    "date" : "2026-12-07",
+    "EUR" : 0.92039,
+    "GBP" : 0.77009
+  },
+  "fetchedAt" : "2026-12-07T17:45:58.280035774Z"
+}, {
+  "source" : "frankfurter",
+  "title" : "Rates for USD on 2026-12-07",
+  "attributes" : {
+    "base" : "USD",
+    "amount" : 1.0,
+    "date" : "2026-12-07",
+    "EUR" : 0.92039,
+    "GBP" : 0.77009
+  },
+  "fetchedAt" : "2026-12-07T17:46:08.349315375Z"
+} ]
