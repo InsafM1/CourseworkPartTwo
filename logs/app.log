@@ -1,0 +1,13 @@
+2026-12-07 19:55:48.678 INFO  com.aggregator.CourseworkPartTwoApplication - Starting CourseworkPartTwoApplication using Java 21.0.12.1 with PID 15251 (/home/insaf/OpenideProjects/CourseworkPartTwo/target/classes started by insaf in /home/insaf/OpenideProjects/CourseworkPartTwo)
+2026-12-07 19:55:48.683 INFO  com.aggregator.CourseworkPartTwoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 19:55:48.912 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.6.Final
+2026-12-07 19:55:49.873 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-07 19:55:49.889 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-07 19:55:49.891 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 19:55:49.891 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-07 19:55:49.937 INFO  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1179 ms
+2026-12-07 19:55:50.948 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-12-07 19:55:50.960 INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-07 19:55:50.970 INFO  com.aggregator.CourseworkPartTwoApplication - Started CourseworkPartTwoApplication in 2.829 seconds (process running for 3.541)
+2026-12-07 19:55:57.892 INFO  org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 19:55:57.897 INFO  org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete

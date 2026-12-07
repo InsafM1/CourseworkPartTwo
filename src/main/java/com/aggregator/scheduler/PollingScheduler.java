@@ -51,7 +51,7 @@ public class PollingScheduler {
                       Map<String, List<Map<String, String>>> paramsBySource,
                       String format) {
         if (isRunning.get()) {
-            throw new IllegalArgumentException("polling is already running");
+            throw new IllegalStateException("polling is already running");
         }
 
         if (sourcesNames.isEmpty()) {
