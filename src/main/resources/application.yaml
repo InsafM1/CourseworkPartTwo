@@ -9,26 +9,28 @@ app:
     path:
       json-file: "data/result.json"
       csv-file: "data/result.csv"
+    default-storage:
+      format: "json"
+      file-path: "data/result.json"
 
   polling:
     n: 4
     t: 10
-    default-format: json
-    file-path: data/result.json
 
   sources:
-    open-meteo:
-      - latitude: "52.52"
-        longitude: "13.41"
-        current: "temperature_2m"
-      - latitude: "40.71"
-        longitude: "-74.01"
-        current: "temperature_2m"
-    frankfurter:
-      - base: "USD"
-        symbols: "EUR,GBP"
-      - base: "EUR"
-        symbols: "USD,JPY"
-    jsonplaceholder:
-      - limit: "3"
-      - userId: "2"
+    sources-default-params:
+      open-meteo:
+        - latitude: "52.52"
+          longitude: "13.41"
+          current: "temperature_2m"
+        - latitude: "40.71"
+          longitude: "-74.01"
+          current: "temperature_2m"
+      frankfurter:
+        - base: "USD"
+          symbols: "EUR,GBP"
+        - base: "EUR"
+          symbols: "USD,JPY"
+      jsonplaceholder:
+        - _limit: "3"
+        - userId: "2"

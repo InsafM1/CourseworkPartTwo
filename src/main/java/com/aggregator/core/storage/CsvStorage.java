@@ -32,7 +32,7 @@ public class CsvStorage implements Storage {
     }
 
     @Override
-    public void save(List<AggregatedItem> items, WriteMode mode) {
+    public synchronized void save(List<AggregatedItem> items, WriteMode mode) {
         boolean exists = Files.exists(file);
         boolean writeHeader = (mode == WriteMode.NEW) || !exists;
 

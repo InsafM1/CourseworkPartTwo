@@ -24,7 +24,7 @@ public class JsonStorage implements Storage {
     }
 
     @Override
-    public void save(List<AggregatedItem> items, WriteMode mode) {
+    public synchronized void save(List<AggregatedItem> items, WriteMode mode) {
         List<AggregatedItem> allItems = new ArrayList<>();
         if (mode == WriteMode.APPEND && Files.exists(file)) {
             allItems.addAll(load());

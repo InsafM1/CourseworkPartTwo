@@ -24,7 +24,7 @@ public class JavaHttpClientWrapper implements HttpClientWrapper {
 
     @Override
     public String get(String url) {
-        log.info("HTTP GET {}", url);
+        log.info("[START] HTTP GET {}", url);
 
         long startTime = System.currentTimeMillis();
 
@@ -42,7 +42,7 @@ public class JavaHttpClientWrapper implements HttpClientWrapper {
             );
 
             long elapsed = System.currentTimeMillis() - startTime;
-            log.info("HTTP GET {} -> {} in {} ms", url, response.statusCode(), elapsed);
+            log.info("[END] HTTP GET {} -> {} in {} ms", url, response.statusCode(), elapsed);
             if (response.statusCode() < 200 || response.statusCode() >= 300) {
                 throw new HttpException("HTTP " + response.statusCode() + " for " + url);
             }
@@ -50,7 +50,7 @@ public class JavaHttpClientWrapper implements HttpClientWrapper {
             return response.body();
         } catch (IOException | InterruptedException | IllegalArgumentException e) {
             long elapsed = System.currentTimeMillis() - startTime;
-            log.error("HTTP GET {} failed in {} ms: {}", url, elapsed, e.getMessage());
+            log.error("[END] HTTP GET {} failed in {} ms: {}", url, elapsed, e.getMessage());
             throw new HttpException("Request failed: " + url, e);
         }
     }
