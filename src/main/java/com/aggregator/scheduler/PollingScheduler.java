@@ -55,7 +55,7 @@ public class PollingScheduler {
             throw new IllegalStateException("polling is already running");
         }
 
-        Storage storage = format == null ? storages.get(storageProperties.defaultStorage().get("format")) : storages.get(format);
+        Storage storage = format == null ? storages.get(storageProperties.getFormat()) : storages.get(format);
         if (storage == null) {
             throw new IllegalArgumentException("Unknown format: " + format);
         }
@@ -69,7 +69,7 @@ public class PollingScheduler {
         log.info("Polling started. Threads: {}, Interval: {}s, Format: {}", pollingConfig.getN(), pollingConfig.getT(), format);
 
         for (ApiSource source : sources) {
-            if (!sourcesNames.contains(source.getName())) {
+            if (!sourcesNames.isEmpty() && !sourcesNames.contains(source.getName())) {
                 continue;
             }
 

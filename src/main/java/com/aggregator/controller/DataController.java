@@ -32,7 +32,8 @@ public class DataController {
     }
 
     @GetMapping
-    public ResponseEntity<CreateResponse<List<AggregatedItem>>> getData(@RequestParam(required = false) String source, @RequestParam(defaultValue = "${app.storage.default-storage.file-path}") String format) {
+    public ResponseEntity<CreateResponse<List<AggregatedItem>>> getData(@RequestParam(required = false) String source,
+                                                                        @RequestParam(defaultValue = "${app.storage.default-storage.format}") String format) {
         Storage storage = storages.get(format);
         if (storage == null) {
             throw new IllegalArgumentException("Unknown format: " + format);
